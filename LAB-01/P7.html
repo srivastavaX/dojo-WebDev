@@ -1,0 +1,86 @@
+<!-- Create a webpage using HTML only that demonstrates the use of different types 
+of lists. Display an unordered list showing at least five favorite subjects or 
+skills and an ordered list showing three daily activities or steps of a process. 
+Also include a description list (<dl>) with at least two terms and their 
+corresponding descriptions. Demonstrate list nesting by placing one list inside 
+another and as a mini challenge, change the list style using the type attribute 
+and create a mixed list where an unordered list is placed inside an ordered list -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML LISTS DEMONSTRATION</title>
+    <style>
+        header {
+            background-color: #caffbf;
+            color: rgb(30, 42, 109);
+            text-align: center;
+            padding: 20px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>HTML LISTS DEMONSTRATION</h1>
+    </header>
+
+    <!-- UNORDERED LIST -->
+    <h2>MY FAVORITE SUBJECTS</h2>
+    <ul type="square">
+        <li>Mathematics</li>
+        <li>Physics
+            <ul type="circle">
+                <li>Classical Mechanics</li>
+                <li>Electromagnetism</li>
+            </ul>
+        </li>
+        <li>Web Development</li>
+        <li>DBMS</li>
+        <li>Operating System</li>
+    
+    <!-- ORDERED LIST -->
+    <h2>MY DAILY ACTIVITIES</h2>
+    <ol type="I">
+        <li>Wake Up</li>
+        <li>Freshen Up</li>
+        <li>Attend Classes
+            <ol type="a">
+                <li>Math Class</li>
+                <li>Web Application Class</li>
+                <li>DBMS Class</li>
+            </ol>
+        </li>
+        <li>Study</li>
+    </ol>
+    
+    <!-- MIXED LIST -->
+    <h2>MIXED LIST EXAMPLE: Recipe For Pasta</h2>
+    <ol type="1">
+        <li>Chop Veggies
+            <ul type="disc">
+                <li>Chop Onions</li>
+                <li>Chop Tomatoes</li>
+                <li>Chop Capsicum</li>
+            </ul>
+        </li>
+        <li>Boil Pasta</li>
+        <li>Prepare Sauce</li>
+        <li>Mix Pasta with Sauce</li>
+        <li>Serve Hot</li>
+    </ol>
+    
+    <!-- DESCRIPTION LIST -->
+    <h2>DESCRIPTION LIST EXAMPLE</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>A markup langugage. Used to design web pages</dd>
+        <dt>CSS: Cascading Style Sheets</dt>
+        <dd>Language with style rules, used for styling webpages.</dd>
+        <dt>JavaScript</dt>
+        <dd>A Scripting language, Used to make web pages interactive.</dd>
+    </dl>
+</body>
+</html>

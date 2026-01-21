@@ -1,0 +1,155 @@
+<!-- Create a multi-section webpage using semantic HTML elements only. The webpage 
+should include a <header> section containing the title of the website, a <nav> 
+section with navigation links, multiple <section> elements for different content 
+areas, and a <footer> section for footer information. Each navigation link 
+should use anchor tags (<a>) to scroll to its corresponding section using section
+id attributes. Ensure proper use of semantic tags, meaningful section headings, 
+and well-structured HTML code. Navigation between sections should work correctly 
+when the links are clicked. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEMANTIC TAGS USAGE EXAMPLE</title>
+    <style>
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header, nav, section, footer {
+            padding: 20px;
+            margin: 10px;
+        }
+
+        header {
+            background-color: #caffbf;
+            color: rgb(30, 42, 109);
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: #333;
+        }
+
+        footer {
+            background-color: #ddd;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>X Cafeteria</h1>
+    </header>
+
+    <!-- NAVBAR SECTION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#history">History</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+    <!-- HOME SECTION -->
+    <section id="home">
+        <h2>Welcome to X Cafeteria</h2>
+        <p>Your one-stop destination for delicious food and a cozy dining 
+            experience. Explore our website to learn more about us, our history, 
+            facilities, and how to get in touch.
+        </p>
+    </section>
+        
+        <br> <hr> <br>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>X Cafeteria has been serving the community with a variety of 
+            delectable dishes for over three decades. Our menu features a blend of 
+            traditional and contemporary cuisine, catering to diverse tastes and 
+            preferences.
+        </p>
+        
+        <br> <hr> <br>
+
+        <h2>Why Choose X Cafeteria?</h2>
+        <p>At X Cafeteria, we prioritize quality, taste, and customer 
+            satisfaction. Our chefs use only the freshest ingredients to prepare 
+            each meal, ensuring a delightful dining experience every time.
+        </p>
+        
+        <p>Visit us today and experience the taste of excellence!</p>
+    </section>
+        
+        <br> <hr> <br>
+
+    <!-- HISTORY SECTION -->
+    <section id="history">
+        <h2>Our History</h2>
+        <p>X Cafeteria was established in 1990 with a vision to provide quality 
+            food at affordable prices. Over the years, we have grown into a 
+            beloved establishment known for our diverse menu and exceptional 
+            service.
+        </p>
+        
+        <p>From humble beginnings to becoming a community favorite, our journey 
+            is a testament to our dedication to culinary excellence and customer 
+            satisfaction.
+        </p>
+    </section>
+        
+        <br> <hr> <br>
+
+    <!-- FACILITIES SECTION -->
+    <section id="facilities">
+        <h2>Our Facilities</h2>
+        <p>At X Cafeteria, we offer a range of facilities to enhance your dining 
+            experience, including:
+        </p>
+        <ul>
+            <li>Spacious seating arrangements for individuals and groups</li>
+            <li>Free Wi-Fi for all customers</li>
+            <li>Outdoor seating area</li>
+            <li>Special dietary options including vegan and gluten-free meals</li>
+            <li>Friendly and attentive staff to cater to your needs</li>
+        </ul>
+        
+        <p>We strive to create a comfortable and welcoming environment for all 
+            our patrons.
+        </p>
+    </section>
+        
+        <br> <hr> <br>
+
+    <!-- CONTACT US SECTION -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feedback, or would like to make a reservation, 
+            please feel free to reach out to us:
+        </p>
+        <ul>
+            <li>Email: contact@xcafeteria.com</li>
+            <li>Phone: +123-456-7890</li>
+            <li>Address: 123 Food Street, Dharan</li>
+        </ul>
+    </section>
+        
+        <br> <hr> <br>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2026 X Cafeteria. All rights reserved.</p>
+    </footer>
+</body>
+</html>
